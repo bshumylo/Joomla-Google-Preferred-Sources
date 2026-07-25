@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="content" method="upgrade">
+    <name>PLG_CONTENT_PREFERREDSOURCES</name>
+    <author>Bogdan Shumylo</author>
+    <authorEmail>bshumylo@gmail.com</authorEmail>
+    <authorUrl>https://github.com/bshumylo</authorUrl>
+    <creationDate>2026-07-25</creationDate>
+    <copyright>(C) 2026 Bogdan Shumylo</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE</license>
+    <version>1.0.0</version>
+    <description>PLG_CONTENT_PREFERREDSOURCES_XML_DESCRIPTION</description>
+    <namespace path="src">Shumylo\Plugin\Content\Preferredsources</namespace>
+    <files>
+        <folder plugin="preferredsources">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+    </files>
+    <media destination="plg_content_preferredsources" folder="media">
+        <folder>badges</folder>
+    </media>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_content_preferredsources.ini</language>
+        <language tag="en-GB">language/en-GB/plg_content_preferredsources.sys.ini</language>
+        <language tag="uk-UA">language/uk-UA/plg_content_preferredsources.ini</language>
+        <language tag="uk-UA">language/uk-UA/plg_content_preferredsources.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="domain"
+                    type="text"
+                    label="PLG_CONTENT_PREFERREDSOURCES_DOMAIN_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_DOMAIN_DESC"
+                    filter="string"
+                    hint="example.com"
+                />
+                <field
+                    name="auto_position"
+                    type="list"
+                    label="PLG_CONTENT_PREFERREDSOURCES_POSITION_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_POSITION_DESC"
+                    default="afterDisplay"
+                    validate="options"
+                >
+                    <option value="none">PLG_CONTENT_PREFERREDSOURCES_POSITION_NONE</option>
+                    <option value="afterTitle">PLG_CONTENT_PREFERREDSOURCES_POSITION_AFTERTITLE</option>
+                    <option value="beforeDisplay">PLG_CONTENT_PREFERREDSOURCES_POSITION_BEFORE</option>
+                    <option value="afterDisplay">PLG_CONTENT_PREFERREDSOURCES_POSITION_AFTER</option>
+                </field>
+                <field
+                    name="show_in_listings"
+                    type="radio"
+                    layout="joomla.form.field.radio.switcher"
+                    label="PLG_CONTENT_PREFERREDSOURCES_LISTINGS_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_LISTINGS_DESC"
+                    default="0"
+                    filter="integer"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field
+                    name="badge_language"
+                    type="list"
+                    label="PLG_CONTENT_PREFERREDSOURCES_LANGUAGE_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_LANGUAGE_DESC"
+                    default="auto"
+                    validate="options"
+                >
+                    <option value="auto">PLG_CONTENT_PREFERREDSOURCES_LANGUAGE_AUTO</option>
+                    <option value="da">Dansk (da)</option>
+                    <option value="de">Deutsch (de)</option>
+                    <option value="en">English (en)</option>
+                    <option value="es">Español (es)</option>
+                    <option value="et">Eesti (et)</option>
+                    <option value="fi">Suomi (fi)</option>
+                    <option value="fr">Français (fr)</option>
+                    <option value="hi">हिन्दी (hi)</option>
+                    <option value="iw">עברית (iw)</option>
+                    <option value="ja">日本語 (ja)</option>
+                    <option value="ko">한국어 (ko)</option>
+                    <option value="no">Norsk (no)</option>
+                    <option value="pt-br">Português — Brasil (pt-br)</option>
+                    <option value="ru">Русский (ru)</option>
+                    <option value="sv">Svenska (sv)</option>
+                    <option value="tr">Türkçe (tr)</option>
+                    <option value="uk">Українська (uk)</option>
+                </field>
+                <field
+                    name="badge_style"
+                    type="list"
+                    label="PLG_CONTENT_PREFERREDSOURCES_STYLE_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_STYLE_DESC"
+                    default="auto"
+                    validate="options"
+                >
+                    <option value="auto">PLG_CONTENT_PREFERREDSOURCES_STYLE_AUTO</option>
+                    <option value="light">PLG_CONTENT_PREFERREDSOURCES_STYLE_LIGHT</option>
+                    <option value="dark">PLG_CONTENT_PREFERREDSOURCES_STYLE_DARK</option>
+                </field>
+                <field
+                    name="badge_width"
+                    type="number"
+                    label="PLG_CONTENT_PREFERREDSOURCES_WIDTH_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_WIDTH_DESC"
+                    default="240"
+                    min="80"
+                    max="676"
+                    step="1"
+                    filter="integer"
+                />
+                <field
+                    name="badge_margin"
+                    type="text"
+                    label="PLG_CONTENT_PREFERREDSOURCES_MARGIN_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_MARGIN_DESC"
+                    filter="string"
+                    hint="24px 0"
+                />
+                <field
+                    name="badge_align"
+                    type="list"
+                    label="PLG_CONTENT_PREFERREDSOURCES_ALIGN_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_ALIGN_DESC"
+                    default="left"
+                    validate="options"
+                >
+                    <option value="left">PLG_CONTENT_PREFERREDSOURCES_ALIGN_LEFT</option>
+                    <option value="center">PLG_CONTENT_PREFERREDSOURCES_ALIGN_CENTER</option>
+                    <option value="right">PLG_CONTENT_PREFERREDSOURCES_ALIGN_RIGHT</option>
+                </field>
+            </fieldset>
+            <fieldset name="advanced">
+                <field
+                    name="open_new_tab"
+                    type="radio"
+                    layout="joomla.form.field.radio.switcher"
+                    label="PLG_CONTENT_PREFERREDSOURCES_NEWTAB_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_NEWTAB_DESC"
+                    default="1"
+                    filter="integer"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field
+                    name="css_class"
+                    type="text"
+                    label="PLG_CONTENT_PREFERREDSOURCES_CSSCLASS_LABEL"
+                    description="PLG_CONTENT_PREFERREDSOURCES_CSSCLASS_DESC"
+                    filter="string"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

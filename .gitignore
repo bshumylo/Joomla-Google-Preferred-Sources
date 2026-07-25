@@ -1,0 +1,18 @@
+# Build artifacts
+/dist/
+*.zip
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test stand runtime data
+/tests/docker/joomla_data/
+/tests/docker/db_data/
+/tests/docker/test-results.log
+
+# Dependencies (none required, just in case)
+/vendor/
+/node_modules/
