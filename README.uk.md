@@ -76,4 +76,4 @@ templates/<ваш-шаблон>/html/plg_content_preferredsources/default.php
 
 ## Ліцензія
 
-[GNU General Public License v2.0 або новіша](LICENSE) — © 2026 Bogdan Shumylo.
+[GNU General Public License v2.0 або новіша](LICENSE) — © 2026 Bohdan Shumylo.

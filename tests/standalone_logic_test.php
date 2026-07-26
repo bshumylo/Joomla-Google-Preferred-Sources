@@ -8,7 +8,7 @@
  * pure logic (language resolution, shortcode parsing, domain
  * sanitisation, width clamping, alignment validation) via Reflection.
  *
- * @copyright  (C) 2026 Bogdan Shumylo
+ * @copyright  (C) 2026 Bohdan Shumylo
  * @license    GPL-2.0-or-later
  */
 
@@ -123,7 +123,7 @@ namespace {
 
     require dirname(__DIR__) . '/src/Extension/Preferredsources.php';
 
-    use Shumylo\Plugin\Content\Preferredsources\Extension\Preferredsources;
+    use Bshumylo\Plugin\Content\Preferredsources\Extension\Preferredsources;
 
     class StubLanguage
     {

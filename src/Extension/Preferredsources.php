@@ -4,11 +4,11 @@
  * @package     PreferredSources
  * @subpackage  plg_content_preferredsources
  *
- * @copyright   (C) 2026 Bogdan Shumylo. All rights reserved.
+ * @copyright   (C) 2026 Bohdan Shumylo. All rights reserved.
  * @license     GNU General Public License version 2 or later; see LICENSE
  */
 
-namespace Shumylo\Plugin\Content\Preferredsources\Extension;
+namespace Bshumylo\Plugin\Content\Preferredsources\Extension;
 
 \defined('_JEXEC') or die;
 

@@ -78,4 +78,4 @@ The badge images in `media/badges/` are provided by Google for the purpose of pr
 
 ## License
 
-[GNU General Public License v2.0 or later](LICENSE) — © 2026 Bogdan Shumylo.
+[GNU General Public License v2.0 or later](LICENSE) — © 2026 Bohdan Shumylo.

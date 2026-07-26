@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extension type="plugin" group="content" method="upgrade">
     <name>PLG_CONTENT_PREFERREDSOURCES</name>
-    <author>Bogdan Shumylo</author>
-    <authorEmail>bshumylo@gmail.com</authorEmail>
+    <author>Bohdan Shumylo</author>
+    <authorEmail>bshumylo@duck.com</authorEmail>
     <authorUrl>https://github.com/bshumylo</authorUrl>
     <creationDate>2026-07-25</creationDate>
-    <copyright>(C) 2026 Bogdan Shumylo</copyright>
+    <copyright>(C) 2026 Bohdan Shumylo</copyright>
     <license>GNU General Public License version 2 or later; see LICENSE</license>
     <version>1.0.0</version>
     <description>PLG_CONTENT_PREFERREDSOURCES_XML_DESCRIPTION</description>
-    <namespace path="src">Shumylo\Plugin\Content\Preferredsources</namespace>
+    <namespace path="src">Bshumylo\Plugin\Content\Preferredsources</namespace>
     <files>
         <folder plugin="preferredsources">services</folder>
         <folder>src</folder>

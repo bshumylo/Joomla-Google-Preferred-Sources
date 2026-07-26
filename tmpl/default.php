@@ -11,7 +11,7 @@
  * @package     PreferredSources
  * @subpackage  plg_content_preferredsources
  *
- * @copyright   (C) 2026 Bogdan Shumylo. All rights reserved.
+ * @copyright   (C) 2026 Bohdan Shumylo. All rights reserved.
  * @license     GNU General Public License version 2 or later; see LICENSE
  */
 
