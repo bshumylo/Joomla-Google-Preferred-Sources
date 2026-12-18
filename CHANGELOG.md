@@ -4,6 +4,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-18
+
+### Added
+
+- Joomla update server (`update.xml`): new versions are offered in System -> Update -> Extensions.
+- Changelog (`changelog.xml`) and `<changelogurl>`: release notes button in System -> Manage -> Extensions.
+- CI checks: PHP 8.1, 8.3 and 8.4 matrix and a release metadata consistency check (manifest, `update.xml`, `changelog.xml`, tag).
+
+### Changed
+
+- `README.md` and `README.uk.md` rewritten to a common structure with standardized author and license sections.
+- Code reviewed for APIs deprecated or removed in Joomla 6.x (latest 6.2.2): no changes required; Joomla 5.x and PHP 8.1 are still supported.
+
 ## [1.0.0] - 2026-07-25
 
 ### Added
