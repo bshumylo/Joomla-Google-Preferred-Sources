@@ -1,6 +1,11 @@
-# Content – Google Preferred Sources (Joomla! plugin)
+# Google Preferred Sources (Joomla! Content Plugin)
 
 [Українською](README.uk.md)
+
+[![Release](https://img.shields.io/github/v/release/bshumylo/Joomla-Google-Preferred-Sources)](https://github.com/bshumylo/Joomla-Google-Preferred-Sources/releases/latest)
+![Joomla](https://img.shields.io/badge/Joomla-5.x%20|%206.x-blue)
+![PHP](https://img.shields.io/badge/PHP-8.1%2B-777bb4)
+[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-green)](LICENSE)
 
 A native Joomla! 5 / 6 content plugin that adds the official **Google "Preferred sources"** badge to your articles. The badge links readers to the [Google source preferences tool](https://www.google.com/preferences/source) with your domain preselected, so they can mark your site as a preferred source in Google Search (Top Stories, AI Mode, AI Overviews).
 
@@ -18,14 +23,18 @@ Reference: [Google Search Central — Preferred sources](https://developers.goog
 
 ## Requirements
 
-- Joomla! 5.0 or 6.x
-- PHP 8.1+
+- Joomla! 5.x or 6.x
+- PHP 8.1 or newer
 
 ## Installation
 
 1. Download the latest `plg_content_preferredsources-x.y.z.zip` from the [Releases](../../releases) page.
 2. In the Joomla administrator go to **System → Install → Extensions** and upload the zip.
-3. Go to **System → Manage → Plugins**, find **Content - Google Preferred Sources** and enable it.
+3. Go to **System → Manage → Plugins**, find **Content - Google Preferred Sources**, enable it and configure it.
+
+## Updates
+
+Joomla offers new versions in **System → Update → Extensions** through the update server ([`update.xml`](https://github.com/bshumylo/Joomla-Google-Preferred-Sources/blob/main/update.xml)). Release notes are available with the changelog button next to the version number in **System → Manage → Extensions** ([`changelog.xml`](https://github.com/bshumylo/Joomla-Google-Preferred-Sources/blob/main/changelog.xml)).
 
 ## Configuration
 
@@ -67,15 +76,28 @@ templates/<your-template>/html/plg_content_preferredsources/default.php
 
 Only domain-level and subdomain-level sites appear in Google's source preferences tool. Check that your site is listed by entering it in the [tool's search box](https://www.google.com/preferences/source). Displaying the badge does not by itself guarantee inclusion — see Google's documentation.
 
-## Development & testing
-
-- `tests/standalone_logic_test.php` — dependency-free logic tests: `php tests/standalone_logic_test.php`
-- `tests/docker/` — a Docker Compose stand (Joomla + MariaDB) for a live end-to-end check; see `tests/docker/README.md`.
-
-## Trademark & asset notice
+## Trademark and asset notice
 
 The badge images in `media/badges/` are provided by Google for the purpose of promoting the "Preferred sources" feature and are the property of Google LLC. They are **not** covered by this project's GPL license. "Google" and the Google logo are trademarks of Google LLC. This project is not affiliated with or endorsed by Google.
 
+## Development
+
+- `tests/standalone_logic_test.php` — dependency-free logic tests: `php tests/standalone_logic_test.php`
+- `tests/docker/` — a Docker Compose stand (Joomla + MariaDB) for a live end-to-end check; see `tests/docker/README.md`.
+- `bash build/build.sh` (or `build/build.ps1` on Windows) builds the installable zip into `dist/`.
+
+Releases are automated: push a `vX.Y.Z` tag that matches the manifest version.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Author
+
+**Bohdan Shumylo** — [github.com/bshumylo](https://github.com/bshumylo)
+
 ## License
 
-[GNU General Public License v2.0 or later](LICENSE) — © 2026 Bohdan Shumylo.
+GNU General Public License v2.0 or later — see [LICENSE](LICENSE).
+
+© 2026 Bohdan Shumylo

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+    <changelog>
+        <element>preferredsources</element>
+        <type>plugin</type>
+        <folder>content</folder>
+        <version>1.1.0</version>
+        <addition>
+            <item>Joomla update server: new versions are offered in System - Update - Extensions.</item>
+            <item>Release notes are available through the changelog button in System - Manage - Extensions.</item>
+        </addition>
+        <change>
+            <item>README (English and Ukrainian) and the author and license metadata standardized.</item>
+            <item>Continuous integration now tests PHP 8.1, 8.3 and 8.4 and checks that the release metadata is consistent.</item>
+        </change>
+        <note>
+            <item>Requires Joomla 5.0 or later and PHP 8.1 or later. The plugin code was reviewed for APIs removed in Joomla 6.x; no changes were needed.</item>
+        </note>
+    </changelog>
+    <changelog>
+        <element>preferredsources</element>
+        <type>plugin</type>
+        <folder>content</folder>
+        <version>1.0.0</version>
+        <addition>
+            <item>Initial release: Google "Preferred sources" badge for articles, bundled for 17 languages with light and dark variants, automatic or shortcode placement.</item>
+        </addition>
+        <note>
+            <item>Requires Joomla 5.0 or later and PHP 8.1 or later.</item>
+        </note>
+    </changelog>
+</changelogs>
