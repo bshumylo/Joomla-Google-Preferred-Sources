@@ -86,7 +86,7 @@ templates/<ваш-шаблон>/html/plg_content_preferredsources/default.php
 - `tests/docker/` — Docker Compose-стенд (Joomla + MariaDB) для наскрізної перевірки; див. `tests/docker/README.md`.
 - `bash build/build.sh` (або `build/build.ps1` у Windows) збирає інсталяційний zip у `dist/`.
 
-Випуски автоматизовано: надішліть тег `vX.Y.Z`, що збігається з версією в маніфесті.
+Випуски автоматизовано: коли нова `<version>` потрапляє в `main` (разом з оновленими `update.xml` і `changelog.xml`), CI сам створює тег `vX.Y.Z` і GitHub-реліз із zip. Можна також надіслати відповідний тег `vX.Y.Z`.
 
 ## Історія змін
 

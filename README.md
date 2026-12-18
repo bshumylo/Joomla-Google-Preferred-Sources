@@ -86,7 +86,7 @@ The badge images in `media/badges/` are provided by Google for the purpose of pr
 - `tests/docker/` — a Docker Compose stand (Joomla + MariaDB) for a live end-to-end check; see `tests/docker/README.md`.
 - `bash build/build.sh` (or `build/build.ps1` on Windows) builds the installable zip into `dist/`.
 
-Releases are automated: push a `vX.Y.Z` tag that matches the manifest version.
+Releases are automated: when a new `<version>` reaches `main` (with `update.xml` and `changelog.xml` bumped too), CI creates the `vX.Y.Z` tag and a GitHub release with the zip. Pushing a matching `vX.Y.Z` tag works as well.
 
 ## Changelog
 
